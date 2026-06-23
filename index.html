@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Foysal — Figma Designer &amp; WordPress Developer</title>
+  <meta name="description" content="Foysal designs in Figma and builds custom WordPress websites for small businesses — from first sketch to a live, editable site." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:wght@400;500&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome (social icons in footer) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+<header id="siteHeader" aria-label="Main navigation">
+  <nav class="nav">
+    <a href="#" class="logotype"><img src="logo.svg" alt=""></a>
+    <div class="nav__right">
+      <ul class="nav__links" role="list">
+        <li><a href="#what-i-build">What I build</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn btn--ghost nav__cta-btn">Start a project</a>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span class="nav__toggle-icon">☰</span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div>
+        <p class="eyebrow">Figma design &amp; WordPress development</p>
+        <h1>Most designers hand you a file. I hand you a <em>live website.</em></h1>
+        <p class="lede">I design every site in Figma first, then build it with WordPress — responsive, fast, and ready to launch. What you approve is exactly what goes live.</p>
+        <div class="hero__ctas">
+          <a href="#contact" class="btn btn--primary">Start a project</a>
+          <a href="#process" class="btn btn--ghost">See how it works</a>
+        </div>
+      </div>
+      <div class="hero__graphic">
+        <div class="browser-card">
+          <svg viewBox="0 0 460 340" xmlns="http://www.w3.org/2000/svg">
+            <rect class="wire wire-outer" x="20" y="20" width="420" height="300" rx="10" fill="none" stroke="#2563EB" stroke-width="1.5" stroke-dasharray="1440" stroke-dashoffset="1440"/>
+            <line class="wire wire-topbar" x1="20" y1="58" x2="440" y2="58" stroke="#2563EB" stroke-width="1.2" stroke-dasharray="420" stroke-dashoffset="420"/>
+            <g class="wire wire-dots">
+              <circle cx="40" cy="39" r="4.5" fill="#2563EB"/>
+              <circle cx="58" cy="39" r="4.5" fill="#2563EB"/>
+              <circle cx="76" cy="39" r="4.5" fill="#2563EB"/>
+            </g>
+            <rect class="wire wire-nav" x="40" y="76" width="380" height="24" rx="2" fill="none" stroke="#2563EB" stroke-width="1.3" stroke-dasharray="808" stroke-dashoffset="808"/>
+            <rect class="wire wire-hero" x="40" y="112" width="380" height="90" rx="2" fill="none" stroke="#2563EB" stroke-width="1.3" stroke-dasharray="940" stroke-dashoffset="940"/>
+            <rect class="wire wire-ca" x="40" y="214" width="180" height="80" rx="2" fill="none" stroke="#2563EB" stroke-width="1.3" stroke-dasharray="520" stroke-dashoffset="520"/>
+            <rect class="wire wire-cb" x="240" y="214" width="180" height="80" rx="2" fill="none" stroke="#2563EB" stroke-width="1.3" stroke-dasharray="520" stroke-dashoffset="520"/>
+            <rect class="fill-block fill-nav" x="40" y="76" width="380" height="24" rx="2" fill="#DBEAFE" opacity="0"/>
+            <rect class="fill-block fill-hero" x="40" y="112" width="380" height="90" rx="2" fill="#2563EB" opacity="0"/>
+            <rect class="fill-block fill-ca" x="40" y="214" width="180" height="80" rx="2" fill="#3B82F6" opacity="0"/>
+            <rect class="fill-block fill-cb" x="240" y="214" width="180" height="80" rx="2" fill="#DBEAFE" opacity="0"/>
+            <g class="live-tag">
+              <circle cx="402" cy="36" r="4" fill="#7C3AED" class="live-dot"/>
+              <text x="412" y="40" class="build-tag">LIVE</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What I Build — Pillars -->
+  <section id="what-i-build" class="pillars">
+    <div class="wrap">
+      <div class="pillars-header">
+        <div>
+          <p class="eyebrow reveal">What I build</p>
+          <h2 class="section-heading reveal">Three pillars<br>of web excellence.</h2>
+        </div>
+        <a href="#contact" class="cta-outline reveal">Start a project →</a>
+      </div>
+
+      <div class="pillars-grid">
+        <!-- Card 1 — Design -->
+        <div class="pillar-card reveal d1">
+          <span class="pillar-watermark">01</span>
+          <div class="pillar-content">
+            <div class="pillar-top">
+              <span class="pillar-num">01 / Design</span>
+              <div class="pillar-icon-wrap">✏️</div>
+            </div>
+            <h3 class="pillar-title">Figma<br>Design</h3>
+            <div class="pillar-divider"></div>
+            <p class="pillar-desc">Every pixel is intentional. I design in Figma so you see exactly how your site will look — colors, typography, layout — before a single line of code. No surprises, just your vision.</p>
+            <a href="#process" class="pillar-link">
+              See the process
+              <span class="pillar-link-arrow">→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 2 — Development -->
+        <div class="pillar-card reveal d2">
+          <span class="pillar-watermark">02</span>
+          <div class="pillar-content">
+            <div class="pillar-top">
+              <span class="pillar-num">02 / Develop</span>
+              <div class="pillar-icon-wrap">💻</div>
+            </div>
+            <h3 class="pillar-title">WordPress<br>Development</h3>
+            <div class="pillar-divider"></div>
+            <p class="pillar-desc">I turn approved designs into custom WordPress themes. Clean code, responsive on all devices, and built for speed. You get a site you can easily update yourself.</p>
+            <a href="#work" class="pillar-link">
+              View recent work
+              <span class="pillar-link-arrow">→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 3 — Launch & Support -->
+        <div class="pillar-card reveal d3">
+          <span class="pillar-watermark">03</span>
+          <div class="pillar-content">
+            <div class="pillar-top">
+              <span class="pillar-num">03 / Launch</span>
+              <div class="pillar-icon-wrap">🚀</div>
+            </div>
+            <h3 class="pillar-title">Launch &amp;<br>Support</h3>
+            <div class="pillar-divider"></div>
+            <p class="pillar-desc">I handle the launch, walk you through managing your site, and provide 3 months of free support. Ongoing maintenance plans keep everything secure and up-to-date.</p>
+            <a href="#contact" class="pillar-link">
+              Let’s launch yours
+              <span class="pillar-link-arrow">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What you get — Zigzag Features -->
+  <section id="what-you-get" class="features">
+    <div class="wrap">
+      <div class="features-header">
+        <div>
+          <p class="eyebrow reveal">What you get with every project</p>
+          <h2 class="section-heading reveal">More than just<br>a website.</h2>
+        </div>
+        <p class="features-sub reveal">
+          Five interlocking systems, each built to protect a different dimension of your online presence.
+        </p>
+      </div>
+
+      <div class="zigzag-track">
+        <!-- Item 1 -->
+        <div class="zz-item reveal" data-color="#2563EB">
+          <div class="zz-circle-wrap">
+            <div class="zz-circle">
+              <div class="sat-arc"></div>
+              <div class="sat-arc-spin"></div>
+              <div class="sat-inner">
+                <span class="sat-num">1</span>
+                <span class="sat-icon">🛠️</span>
+              </div>
+            </div>
+          </div>
+          <div class="zz-spine-dot"></div>
+          <div class="zz-text">
+            <div class="sat-title">3 Months Free Support</div>
+            <p class="sat-desc">After launch I'm still here — bug fixes, small tweaks, and help getting comfortable, all included at no extra cost. A safety net while you settle in.</p>
+            <span class="sat-tag">Zero risk · Peace of mind</span>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="zz-item reveal" data-color="#0EA5E9">
+          <div class="zz-text">
+            <div class="sat-title">Fully Responsive</div>
+            <p class="sat-desc">Your site looks great on phones, tablets, and desktops — tested across real devices before it goes live. No pinching, no squinting.</p>
+            <span class="sat-tag">Mobile, tablet, desktop</span>
+          </div>
+          <div class="zz-spine-dot"></div>
+          <div class="zz-circle-wrap">
+            <div class="zz-circle">
+              <div class="sat-arc"></div>
+              <div class="sat-arc-spin"></div>
+              <div class="sat-inner">
+                <span class="sat-num">2</span>
+                <span class="sat-icon">📱</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="zz-item reveal" data-color="#7C3AED">
+          <div class="zz-circle-wrap">
+            <div class="zz-circle">
+              <div class="sat-arc"></div>
+              <div class="sat-arc-spin"></div>
+              <div class="sat-inner">
+                <span class="sat-num">3</span>
+                <span class="sat-icon">⚡</span>
+              </div>
+            </div>
+          </div>
+          <div class="zz-spine-dot"></div>
+          <div class="zz-text">
+            <div class="sat-title">Speed & SEO Basics</div>
+            <p class="sat-desc">Built with clean code and fast hosting recommendations, plus the on‑page SEO setup that helps people find you. First impressions count — and load fast.</p>
+            <span class="sat-tag">Core Web Vitals · On‑page SEO</span>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="zz-item reveal" data-color="#F4A23A">
+          <div class="zz-text">
+            <div class="sat-title">Handover & Training</div>
+            <p class="sat-desc">I walk you through how to update text, images, and blog posts yourself. No developer needed for everyday changes — you stay in control.</p>
+            <span class="sat-tag">Video walkthrough · Documentation</span>
+          </div>
+          <div class="zz-spine-dot"></div>
+          <div class="zz-circle-wrap">
+            <div class="zz-circle">
+              <div class="sat-arc"></div>
+              <div class="sat-arc-spin"></div>
+              <div class="sat-inner">
+                <span class="sat-num">4</span>
+                <span class="sat-icon">📚</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="zz-item reveal" data-color="#22c55e">
+          <div class="zz-circle-wrap">
+            <div class="zz-circle">
+              <div class="sat-arc"></div>
+              <div class="sat-arc-spin"></div>
+              <div class="sat-inner">
+                <span class="sat-num">5</span>
+                <span class="sat-icon">🔒</span>
+              </div>
+            </div>
+          </div>
+          <div class="zz-spine-dot"></div>
+          <div class="zz-text">
+            <div class="sat-title">Maintenance Options</div>
+            <p class="sat-desc">Need ongoing updates, backups, or security checks? I offer flexible monthly plans after the first three months. Your site stays fresh and protected.</p>
+            <span class="sat-tag">Monthly plans · Backups · Security</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section id="process">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">How it works</p>
+        <h2>From a Figma sketch to a live WordPress site.</h2>
+      </div>
+      <div class="process__list">
+        <div class="process__item reveal">
+          <span class="process__stage">Stage 01 — Discover</span>
+          <div class="process__content">
+            <h3>We talk it through</h3>
+            <p>A short conversation about your business, who it's for, and what the site actually needs to do.</p>
+          </div>
+          <div class="process__image">
+            <div class="stage-preview"><img src="Stage 01 Discover.png" alt=""></div>
+          </div>
+        </div>
+        <div class="process__item reveal">
+          <span class="process__stage">Stage 02 — Design</span>
+          <div class="process__content">
+            <h3>The full site, in Figma</h3>
+            <p>You see and approve exactly how it'll look before a single line of code is written.</p>
+          </div>
+          <div class="process__image">
+            <div class="stage-preview"><img src="Stage 02 Design.png" alt=""></div>
+          </div>
+        </div>
+        <div class="process__item reveal">
+          <span class="process__stage">Stage 03 — Build</span>
+          <div class="process__content">
+            <h3>Built with WordPress</h3>
+            <p>Responsive, fast, and easy for you to update later — not just a static image of a website.</p>
+          </div>
+          <div class="process__image">
+            <div class="stage-preview"><img src="Stage 03 Build.png" alt=""></div>
+          </div>
+        </div>
+        <div class="process__item reveal">
+          <span class="process__stage">Stage 04 — Launch</span>
+          <div class="process__content">
+            <h3>It goes live</h3>
+            <p>You get a walkthrough of how to manage it, and I'm around afterward for fixes.</p>
+          </div>
+          <div class="process__image">
+            <div class="stage-preview"><img src="Stage 04 Launch.png" alt=""></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work (Recent Client Work) -->
+  <section id="work" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Recent client work</p>
+        <h2>A few projects I've shipped.</h2>
+      </div>
+      <div class="work__grid">
+        <div class="work-card reveal">
+          <div class="work-card__preview" aria-hidden="true">
+            <div class="work-card__img-placeholder">🌿</div>
+          </div>
+          <div class="work-card__body">
+            <h3>Verdant Café</h3>
+            <p>Brand refresh &amp; online menu with order‑now teaser</p>
+          </div>
+        </div>
+        <div class="work-card reveal">
+          <div class="work-card__preview" aria-hidden="true">
+            <div class="work-card__img-placeholder">🧘</div>
+          </div>
+          <div class="work-card__body">
+            <h3>Mindful Coach</h3>
+            <p>Booking funnel, session packages &amp; blog</p>
+          </div>
+        </div>
+        <div class="work-card reveal">
+          <div class="work-card__preview" aria-hidden="true">
+            <div class="work-card__img-placeholder">🔧</div>
+          </div>
+          <div class="work-card__body">
+            <h3>UrbanFix Services</h3>
+            <p>Service list, quote form &amp; technician profiles</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="wrap about__grid">
+      <div class="reveal">
+        <p class="eyebrow">About</p>
+        <h2>Hi, I'm Foysal.</h2>
+      </div>
+      <div class="reveal">
+        <p>I'm a <strong>Figma designer and WordPress developer</strong> based in Dhaka. I design every site in Figma, then build it with WordPress — so there's no gap between what you approve and what actually ships.</p>
+        <p>I work with small businesses and startups who want a site that looks considered, is easy to update, and doesn't feel like a generic template.</p>
+        <div class="toolkit">
+          <span>Figma</span>
+          <span>WordPress</span>
+          <span>Motion &amp; animation</span>
+          <span>Responsive build</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <p class="eyebrow" style="justify-content:center;">Get in touch</p>
+      <h2 class="reveal">Have a project in mind?</h2>
+      <p class="reveal">Tell me a bit about your business and what you need — I'll get back to you within a day or two.</p>
+      <a href="mailto:hello@example.com" class="btn btn--primary reveal">Email hello@example.com</a>
+    </div>
+  </section>
+</main>
+
+<!-- Footer — glassmorphism with SVG logo -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-logo-wrap">
+      <div class="footer-logo">
+        <a href="#" class="logotype"><img src="logo.svg" alt=""></a>
+      </div>
+      <p class="footer-tagline">Empowering small businesses to own their online presence — one custom website at a time.</p>
+      <div class="footer-social">
+        <a href="#" class="soc-btn"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#" class="soc-btn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#" class="soc-btn"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" class="soc-btn"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h5>Services</h5>
+      <ul>
+        <li><a href="#what-i-build">Landing Pages</a></li>
+        <li><a href="#what-i-build">Business Websites</a></li>
+        <li><a href="#what-i-build">Custom Builds</a></li>
+        <li><a href="#what-you-get">Maintenance</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Work</h5>
+      <ul>
+        <li><a href="#work">Verdant Café</a></li>
+        <li><a href="#work">Mindful Coach</a></li>
+        <li><a href="#work">UrbanFix Services</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Company</h5>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2026 Foysal. All rights reserved. Made with ❤️ by <a href="https://www.linkedin.com/in/thefoysalhasan/" target="_blank" rel="noopener noreferrer" class="footer-credit">Foysal Hasan</a>.</span>
+    <span class="footer-copy">Privacy · Terms · Accessibility</span>
+  </div>
+</footer>
+
+<script src="index.js" defer></script>
+</body>
+</html>
